@@ -37,9 +37,9 @@ def convert_keithley_usb(filename):
     print(f"[SUCCESS] Saved to {output_name}")
 
 if __name__ == "__main__":
-    matches = glob("sensing_*.csv")
+    matches = glob("*.csv")
     if not matches:
-        print("[ERROR] No file like 'sensing_*.csv' found in this folder.")
+        print("[ERROR] No file like '*.csv' found in this folder.")
     else:
         for file in matches:
             print(f"[INFO] Converting: {file}")
