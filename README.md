@@ -1,4 +1,4 @@
-# IPMC-actuation-test-data-process
+# 🔥Thermo-electro-mechanical IPMC-actuation-testing system
 
 Python script to process data from a thermo- and electro-mechanical actuation system
 
